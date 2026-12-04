@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:03:41.395Z",
+  "generated_at": "2026-12-04T15:00:12.811Z",
   "repos": [
     {
       "name": "SortnScan",
@@ -12,14 +12,44 @@
       "language": "Kotlin",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-03T22:50:50Z",
+      "pushed_at": "2026-12-04T08:13:35Z",
       "created_at": "2026-12-03T17:01:40Z",
       "apk": {
-        "name": "SortnScan-0.2.1.apk",
-        "url": "https://github.com/PurpleNinjaRadish/SortnScan/releases/download/sortnscan-v0.2.1/SortnScan-0.2.1.apk",
-        "tag": "sortnscan-v0.2.1",
-        "size": 49373941
+        "name": "SortnScan-0.2.2.apk",
+        "url": "https://github.com/PurpleNinjaRadish/SortnScan/releases/download/sortnscan-v0.2.2/SortnScan-0.2.2.apk",
+        "tag": "sortnscan-v0.2.2",
+        "size": 49390421
       }
+    },
+    {
+      "name": "mault",
+      "description": "Open-source trading card sorter. A 3D-printed machine scans each card with your webcam, identifies it in the browser, and sorts it into bins by your own rules. Supports Magic, Pokémon, Lorcana, One Piece, Yu-Gi-Oh! and more.",
+      "html_url": "https://github.com/PurpleNinjaRadish/mault",
+      "homepage": "https://mault.xyz",
+      "has_pages": false,
+      "fork": true,
+      "archived": false,
+      "language": "",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-04T08:12:19Z",
+      "created_at": "2026-11-29T14:02:12Z",
+      "apk": null
+    },
+    {
+      "name": "Github.io",
+      "description": "Share page for all tools",
+      "html_url": "https://github.com/PurpleNinjaRadish/Github.io",
+      "homepage": "",
+      "has_pages": true,
+      "fork": false,
+      "archived": false,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-04T06:03:42Z",
+      "created_at": "2026-11-23T19:02:26Z",
+      "apk": null
     },
     {
       "name": "CollectorVision",
@@ -40,21 +70,6 @@
         "tag": "sortscan-v0.1.5",
         "size": 49373941
       }
-    },
-    {
-      "name": "Github.io",
-      "description": "Share page for all tools",
-      "html_url": "https://github.com/PurpleNinjaRadish/Github.io",
-      "homepage": "",
-      "has_pages": true,
-      "fork": false,
-      "archived": false,
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-03T05:12:15Z",
-      "created_at": "2026-11-23T19:02:26Z",
-      "apk": null
     },
     {
       "name": "Odin-2",
@@ -84,21 +99,6 @@
       "stars": 0,
       "pushed_at": "2026-12-03T02:59:17Z",
       "created_at": "2026-11-22T23:30:50Z",
-      "apk": null
-    },
-    {
-      "name": "mault",
-      "description": "Open-source trading card sorter. A 3D-printed machine scans each card with your webcam, identifies it in the browser, and sorts it into bins by your own rules. Supports Magic, Pokémon, Lorcana, One Piece, Yu-Gi-Oh! and more.",
-      "html_url": "https://github.com/PurpleNinjaRadish/mault",
-      "homepage": "https://mault.xyz",
-      "has_pages": false,
-      "fork": true,
-      "archived": false,
-      "language": "",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-11-30T05:33:58Z",
-      "created_at": "2026-11-29T14:02:12Z",
       "apk": null
     },
     {
