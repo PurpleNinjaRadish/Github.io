@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:56:24.391Z",
+  "generated_at": "2026-12-11T00:20:02.590Z",
   "repos": [
     {
       "name": "mtg-alt-art-studio",
@@ -12,13 +12,13 @@
       "language": "JavaScript",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-09T22:25:05Z",
+      "pushed_at": "2026-12-10T12:04:18Z",
       "created_at": "2026-12-09T09:58:29Z",
       "apk": {
         "name": "alt-art-studio.apk",
         "url": "https://github.com/PurpleNinjaRadish/mtg-alt-art-studio/releases/download/latest/alt-art-studio.apk",
         "tag": "latest",
-        "size": 15024052
+        "size": 15042048
       }
     },
     {
@@ -32,7 +32,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-09T16:58:24Z",
+      "pushed_at": "2026-12-10T06:56:25Z",
       "created_at": "2026-11-23T19:02:26Z",
       "apk": null
     },
