@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:49:10.335Z",
+  "generated_at": "2026-12-13T01:16:59.636Z",
   "repos": [
     {
       "name": "Doomscroll",
@@ -12,9 +12,14 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-12T08:05:05Z",
+      "pushed_at": "2026-12-12T09:40:18Z",
       "created_at": "2026-12-12T07:58:40Z",
-      "apk": null
+      "apk": {
+        "name": "StudyLock.apk",
+        "url": "https://github.com/PurpleNinjaRadish/Doomscroll/releases/download/latest/StudyLock.apk",
+        "tag": "latest",
+        "size": 860016
+      }
     },
     {
       "name": "Ftcestudy",
@@ -27,9 +32,14 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-12T08:05:03Z",
+      "pushed_at": "2026-12-12T09:39:31Z",
       "created_at": "2026-12-12T07:59:47Z",
-      "apk": null
+      "apk": {
+        "name": "FTCE-Study.apk",
+        "url": "https://github.com/PurpleNinjaRadish/Ftcestudy/releases/download/latest/FTCE-Study.apk",
+        "tag": "latest",
+        "size": 888567
+      }
     },
     {
       "name": "Github.io",
@@ -42,7 +52,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-11T16:31:39Z",
+      "pushed_at": "2026-12-12T08:49:11Z",
       "created_at": "2026-11-23T19:02:26Z",
       "apk": null
     },
