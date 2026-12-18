@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:45:37.740Z",
+  "generated_at": "2026-12-18T06:44:31.991Z",
   "repos": [
     {
       "name": "Ftcestudy",
@@ -12,13 +12,13 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-17T23:32:23Z",
+      "pushed_at": "2026-12-18T02:47:38Z",
       "created_at": "2026-12-12T07:59:47Z",
       "apk": {
-        "name": "FTCE-Study.apk",
-        "url": "https://github.com/PurpleNinjaRadish/Ftcestudy/releases/download/latest/FTCE-Study.apk",
-        "tag": "latest",
-        "size": 1134543
+        "name": "RBT-Study.apk",
+        "url": "https://github.com/PurpleNinjaRadish/Ftcestudy/releases/download/rbt-test/RBT-Study.apk",
+        "tag": "rbt-test",
+        "size": 1174263
       }
     },
     {
@@ -32,7 +32,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-17T20:38:25Z",
+      "pushed_at": "2026-12-18T00:45:39Z",
       "created_at": "2026-11-23T19:02:26Z",
       "apk": null
     },
